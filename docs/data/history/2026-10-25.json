@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "fetched_at": "2026-10-25T11:39:54Z",
+ "fetched_at": "2026-12-20T05:12:28Z",
  "meta": {
   "source_url": "https://dashboard.dghs.gov.bd/pages/heoc_dengue_v1.php",
   "source_name": "DGHS Health Emergency Operation Center & Control Room",
@@ -352,9 +352,9 @@
     "Rajshahi",
     "Rangpur",
     "Sylhet",
-    "Raishahi",
     "DNCC",
-    "DSCC"
+    "DSCC",
+    "Raishahi"
    ],
    "series": [
     {
